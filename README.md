@@ -1,0 +1,2 @@
+# MyDuckBot-releases
+Сборки MyDuckBot
